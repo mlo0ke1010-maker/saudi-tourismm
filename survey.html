@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit Saudia - Tourism Survey</title>
+    <link rel="stylesheet" href="css/style.css">
+    <base href="./">
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="left">
+    <span><i class="fas fa-envelope"></i> info@SaudiVision2030.sa</span>
+    
+  </div>
+  <div class="right">
+    <a href="#"><i class="fab fa-facebook-square"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+  </div>
+</div>
+
+
+<header>
+ <div class="navbar">
+    <div class="logo">
+      <img src="images/img1.png" alt="Logo"/>
+    </div>
+    
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">Welcome</a>
+      <a href="diriyah.html">Diriyah</a>
+      <a href="alula.html">AlUla</a>
+      <a href="signup.html">Sign Up</a>
+      <a href="login.html">Sign In</a>
+    </nav>
+  </div>
+</header>
+
+
+<section style="max-width:600px; margin:100px auto; padding:30px; background:beige; border-radius:12px; box-shadow:0 5px 15px black;">
+  <h2 style="text-align:center; color:#006341; margin-bottom:30px;">Tourism Feedback Survey</h2>
+  
+  <form>
+    <div style="margin-bottom:20px;">
+      <label style="display:block; margin-bottom:8px; font-weight:bold;">Which Saudi destination would you like to visit most?</label>
+      <select style="width:100%; padding:10px; border:1px solid #ccc; border-radius:8px;">
+        <option>Diriyah</option>
+        <option>AlUla</option>
+      </select>
+    </div>
+    
+    <div style="margin-bottom:20px;">
+      <label style="display:block; margin-bottom:8px; font-weight:bold;">How satisfied are you with Saudi tourism promotion?</label>
+      <div style="display:flex; justify-content:space-between; margin-bottom:5px;">
+        <span>1 - Not Satisfied</span>
+        <span>5 - Very Satisfied</span>
+      </div>
+      <input type="range" min="1" max="5" value="3" style="width:100%;">
+    </div>
+    
+    <div style="margin-bottom:20px;">
+      <label style="display:block; margin-bottom:8px; font-weight:bold;">What type of tourism interests you most?</label>
+      <div>
+        <input type="checkbox" id="cultural" name="tourism_type" style="margin-right:8px;">
+        <label for="cultural">Cultural & Heritage</label>
+      </div>
+      <div>
+        <input type="checkbox" id="adventure" name="tourism_type" style="margin-right:8px;">
+        <label for="adventure">Adventure & Nature</label>
+      </div>
+      <div>
+        <input type="checkbox" id="modern" name="tourism_type" style="margin-right:8px;">
+        <label for="modern">Modern Attractions</label>
+      </div>
+    </div>
+    
+    <div style="margin-bottom:20px;">
+      <label style="display:block; margin-bottom:8px; font-weight:bold;">Additional comments :</label>
+      <textarea placeholder="Your feedback..." style="width:100%; padding:10px; border:1px solid #ccc; border-radius:8px; height:100px;"></textarea>
+    </div>
+    
+    <button type="submit" style="width:100%; padding:12px; background:#22a6b3; color:white; ">
+      Submit Feedback
+    </button>
+  </form>
+</section>
+
+
+<footer>
+  <p>📧 Email: info@SaudiVision2030.sa &nbsp; | &nbsp; 🌐 Social Media: @SaudiSmartTour</p>
+  <p>©️ 2025 Saudi Smart Tourism — Student Project</p>
+</footer>
+
+
+<div class="bottombar">
+  <a href="index.html">Home</a>
+  <a href="diriyah.html">Diriyah</a>
+  <a href="alula.html">AlUla</a>
+  <a href="about.html">Welcome</a>
+</div>
+
+</body>
+</html>
